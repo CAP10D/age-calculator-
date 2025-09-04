@@ -1,7 +1,7 @@
 # ⏳ Age Calculator
 
-- [Live]()      
-- [Code]()
+- [Live](https://age-calculator-phi-nine.vercel.app/)      
+- [Code](https://github.com/CAP10D/age-calculator-.git)
 
 A simple yet elegant **Age Calculator** web app built with **HTML, CSS, and JavaScript**.  
 Enter your date of birth and instantly see your exact age in **years, months, and days** 🎉
